@@ -69,5 +69,13 @@ Markdown is the primary documentation format. Keep documents understandable to a
 ## 12. Completion criteria
 A task is complete only when approved scope is implemented, required tests are executed and reviewed, documentation/configuration/dependencies are updated, changes are traceable, risks and limitations are recorded, acceptance criteria are met, and required approvals are obtained.
 
-## 13. Before every task
-Read `PROJECT_CONTEXT.md`, this file, `PROJECT_STATE.md`, and the relevant domain documents. If current repo state cannot be accessed, say so and request the needed source; do not rely on memory as a substitute.
+## 13. Mandatory task bootstrap
+Before every task, read in this order:
+1. `AGENTS.md` (this file)
+2. `PROJECT_CONTEXT.md`
+3. `PROJECT_STATE.md`
+4. `REPOSITORY_GUIDE.md`
+5. `repository-map.yaml`
+6. The relevant domain/module README and only the source, contracts, tests, and history needed.
+
+Humans should also consult [the Persian Employee Guide](docs/EMPLOYEE_GUIDE_FA.md). Do not scan the whole repository by default. If current repository access is unavailable, disclose it and request the exact current documents; memory is not a substitute.
