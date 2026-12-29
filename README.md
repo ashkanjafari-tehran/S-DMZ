@@ -8,11 +8,13 @@
 
 ## Start here
 
-1. Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) for the agent bootstrap and source-of-truth hierarchy.
-2. Follow [AGENTS.md](AGENTS.md) for roles, approval gates, engineering, security, testing, and change-control rules.
-3. Check [PROJECT_STATE.md](PROJECT_STATE.md) for verified status and open decisions.
-4. Read [PROJECT_CHARTER.md](PROJECT_CHARTER.md) for project governance.
-5. Navigate detailed records through the [Documentation Index](docs/PROJECT_INDEX.md).
+1. Read [REPOSITORY_GUIDE.md](REPOSITORY_GUIDE.md) for human and AI navigation.
+2. Follow [AGENTS.md](AGENTS.md) for mandatory roles, approval gates, engineering, security, testing, and change-control rules.
+3. Read [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) for the source-of-truth hierarchy.
+4. Check [PROJECT_STATE.md](PROJECT_STATE.md) for verified status and open decisions.
+5. Read [PROJECT_CHARTER.md](PROJECT_CHARTER.md) for project governance.
+6. For the practical Persian onboarding procedure and reusable ChatGPT/Grok/AI prompts, read [راهنمای اجرایی کارکنان](docs/EMPLOYEE_GUIDE_FA.md).
+7. Navigate detailed records through the [Documentation Index](docs/PROJECT_INDEX.md).
 
 ## Important
 
