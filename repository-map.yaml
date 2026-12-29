@@ -1,0 +1,100 @@
+schema_version: "1.0"
+project: S-DMZ
+canonical_repository: "https://github.com/ashkanjafari-tehran/S-DMZ"
+default_branch: main
+status: "proposed-baseline"
+
+reading_order:
+  - AGENTS.md
+  - PROJECT_CONTEXT.md
+  - PROJECT_STATE.md
+  - REPOSITORY_GUIDE.md
+  - repository-map.yaml
+  - docs/PROJECT_INDEX.md
+
+root_documents:
+  - path: README.md
+    purpose: "Repository landing page and first navigation links"
+  - path: PROJECT_CHARTER.md
+    purpose: "Project identity, governance, and boundaries"
+  - path: PROJECT_CONTEXT.md
+    purpose: "Agent bootstrap and source-of-truth hierarchy"
+  - path: PROJECT_STATE.md
+    purpose: "Concise verified status and open decisions"
+  - path: AGENTS.md
+    purpose: "Mandatory human and AI agent working rules"
+  - path: REPOSITORY_GUIDE.md
+    purpose: "Task-oriented human and agent navigation"
+  - path: repository-map.yaml
+    purpose: "Machine-readable repository index"
+
+domains:
+  - path: docs/requirements
+    status: existing
+    purpose: "Requirements, constraints, and acceptance traceability"
+  - path: docs/architecture
+    status: existing
+    purpose: "System context and architecture views"
+  - path: docs/security
+    status: existing
+    purpose: "Threat model, security requirements, and assurance"
+  - path: docs/interfaces
+    status: existing
+    purpose: "API, protocol, schema, and integration contracts"
+  - path: docs/deployment
+    status: existing
+    purpose: "Deployment and release documentation"
+  - path: docs/operations
+    status: existing
+    purpose: "Operational procedures, monitoring, backup, and recovery"
+  - path: docs/testing
+    status: existing
+    purpose: "Test strategy, plans, results, and evidence"
+  - path: docs/decisions
+    status: existing
+    purpose: "Architecture Decision Records"
+  - path: docs/roadmap
+    status: existing
+    purpose: "Approved phases and milestones"
+  - path: docs/reports
+    status: existing
+    purpose: "Reviews, phase reports, and handovers"
+  - path: docs/templates
+    status: existing
+    purpose: "Reusable documentation templates"
+  - path: docs/standards
+    status: proposed
+    purpose: "Cross-project engineering and documentation conventions"
+  - path: docs/EMPLOYEE_GUIDE_FA.md
+    status: proposed
+    purpose: "Persian operating guide and reusable AI onboarding prompts"
+
+implementation_areas:
+  source_code:
+    path: src
+    status: not-created
+    note: "Do not create until requirements, architecture, and implementation scope are approved."
+  automated_tests:
+    path: tests
+    status: not-created
+    note: "Test structure depends on the approved technology and architecture."
+  configuration:
+    path: config
+    status: not-created
+    note: "No configuration schema or deployment model has been approved."
+  automation_and_ci:
+    path: .github/workflows
+    status: not-created
+    note: "Do not introduce technology-specific workflows before stack approval."
+
+status_vocabulary:
+  - Draft
+  - Proposed
+  - Approved
+  - Superseded
+  - Rejected
+
+rules:
+  - "Existing means present in the repository baseline, not necessarily approved as technical design."
+  - "Only explicit Project Owner approval makes a project decision Approved."
+  - "Update this map when repository structure materially changes."
